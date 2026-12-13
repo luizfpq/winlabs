@@ -1,4 +1,4 @@
-Write-Host ">> Desativando serviços extras do Windows 10 LTSC"
+﻿Write-Host ">> Desativando serviços extras do Windows 10 LTSC"
 
 $services = @(
     "DiagTrack",        # Telemetria

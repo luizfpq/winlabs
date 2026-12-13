@@ -1,4 +1,4 @@
-Write-Host ">> Reduzindo impacto do Windows Defender"
+﻿Write-Host ">> Reduzindo impacto do Windows Defender"
 
 # Proteção em tempo real OFF
 Set-MpPreference -DisableRealtimeMonitoring $true

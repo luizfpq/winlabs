@@ -1,4 +1,4 @@
-Write-Host ">> Desativando serviços desnecessários para RDP Desktop"
+﻿Write-Host ">> Desativando serviços desnecessários para RDP Desktop"
 
 $services = @(
     "WSearch",        # Windows Search

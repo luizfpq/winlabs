@@ -1,4 +1,4 @@
-Write-Host ">> Ajustando efeitos visuais"
+﻿Write-Host ">> Ajustando efeitos visuais"
 
 $ve = "HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\VisualEffects"
 New-Item -Path $ve -Force | Out-Null

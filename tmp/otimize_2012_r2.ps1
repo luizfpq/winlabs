@@ -1,4 +1,4 @@
-# ============================================================
+﻿# ============================================================
 # Otimização Windows Server 2012 R2
 # Uso: Desktop RDP leve (Home Lab)
 # Execute como Administrador

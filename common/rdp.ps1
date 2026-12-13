@@ -1,4 +1,4 @@
-Write-Host ">> Otimizando RDP"
+﻿Write-Host ">> Otimizando RDP"
 
 $ts = "HKLM:\SOFTWARE\Policies\Microsoft\Windows NT\Terminal Services"
 New-Item -Path $ts -Force | Out-Null

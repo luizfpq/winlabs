@@ -1,4 +1,4 @@
-Write-Host "`n🚀 Aplicando Performance Mode..."
+﻿Write-Host "`n🚀 Aplicando Performance Mode..."
 
 # Plano Alto Desempenho
 powercfg -setactive SCHEME_MIN
